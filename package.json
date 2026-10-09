@@ -1,0 +1,32 @@
+{
+  "name": "launchforge-mcp",
+  "version": "1.0.0",
+  "description": "LaunchForge - Autonomous SaaS Launch Engineering, Pre-Build Validation, Pricing & Monetization, Converting Landing Pages & First-100-Customers Engine MCP. Engineers full launch strategy with stage diagnosis and 90-day plans, pre-build validation (customer conversation protocol, smoke-test presales, kill criteria), pricing architecture (tier design, lifetime-deal math, freemium conversion, usage-based hybrids), converting landing pages and launch-week playbooks, and first-100-customers acquisition motions with conversion math.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "saas",
+    "launch",
+    "startup",
+    "validation",
+    "pricing",
+    "monetization",
+    "landing-page",
+    "product-hunt",
+    "customer-acquisition",
+    "indie-hacker",
+    "micro-saas",
+    "freemium",
+    "growth",
+    "go-to-market",
+    "cursor",
+    "claude"
+  ],
+  "homepage": "https://mcp-hub.agentweb-hub.workers.dev/mcp/launchforge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AmyGraphics/launchforge-mcp"
+  },
+  "author": "AmyGraphics",
+  "license": "MIT"
+}
